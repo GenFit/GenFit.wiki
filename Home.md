@@ -1,4 +1,4 @@
 Welcome to the GenFit wiki!
 [RKTrackRep](rktrackrep)
 
-[GenFit States](states)
+[GenFit States](GenFit States)

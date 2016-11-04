@@ -1,5 +1,3 @@
-# GenFit States
-
 There are different representations of a state used in genfit:
 
 * State5: (q/p, u', v'. u, v)
